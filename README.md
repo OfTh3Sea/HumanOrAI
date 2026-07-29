@@ -1,73 +1,58 @@
-# Human or AI? 🖐⚙️
+# 🖐️⚙️ Human or AI?
 
-A guessing game that teaches real AI literacy — including the uncomfortable part.
+*A game about the limits of your own instincts. Part of the Wavelength Series.*
 
-**An OfTh3Sea AI Fluency project.**
+## 🌊 Part of the Wavelength Series
 
-## What it is
+Wavelength is a growing series of communication tools and education, built on one idea: everyone could use more support communicating clearly and kindly — and that's not a flaw, it's just true. Teachers use these skills all day in the classroom. Relationship therapists spend careers refining them. Parents, coworkers, teenagers, grandparents — everyone reaches for the right words under pressure, and support for that shouldn't be reserved for people who already have a name for what they need.
 
-You're shown 40 short pieces of writing — text messages, product reviews, bedtime stories, LinkedIn posts, poems. Some were written by a person, some by AI. You guess which is which.
+The series also treats AI-literacy as a communication skill in its own right. As AI becomes part of how people write, message, and create, learning to recognize when it's present — in a text, an email, a kid's homework, a company's marketing — is becoming just as important as knowing how to say something kindly. That matters for individuals and companies alike, at every age.
 
-After every guess, the game shows you:
+**Current tools in the series:**
+- 🌊 **Wavelength** — real-time help simplifying confusing messages, finding the right words, and sparking stalled conversations
+- 📖 **The Conversation Guide** — 70 structured guides for hard conversations, from early childhood through adulthood
+- 🖐️⚙️ **Human or AI?** — a game that teaches AI-literacy by testing (and humbling) your instincts for spotting AI-written text
 
-- **The tells, underlined.** The exact phrases that gave it away, highlighted right in the text, with a plain-language explanation of the pattern.
-- **The counterpart.** If it was AI, you see how a human might've said the same thing. If it was human, you see how AI would've phrased it. Seeing them side by side is where the learning actually happens.
+More tools are planned for the series over time.
 
-## The point (and the plot twist)
+## 💬 What Human or AI? Does
 
-The game gets harder on purpose, across five rounds: **Warm-up → Everyday messages → Stories & school → Getting sneaky → Beyond the Tells.**
+Forty real-feeling writing samples — texts, emails, reviews, poems, journal entries — and one question for each: human, or AI? You guess, then the tell-tale phrases get underlined and explained, alongside how the other side would have written the exact same thing.
 
-In Round 1, the tells work. Stacked symmetry, empty superlatives, audience-hedging — you'll start spotting them everywhere.
+It starts easy. It does not stay easy.
 
-By Round 5, those same tells fall apart. AI can fake messy typos. Real students write "robotic" essays. Polished prose comes from both sides. In the final round, **"Beyond the Tells,"** the rules change entirely.
+## ✨ Features
 
-The final round asks a harder question: **can you detect it?** The answer is often no. Modern AI mimics people so convincingly that the text alone frequently can't prove anything. So in this round, there's a third button: **🤷 Can't tell from the text alone.** That button is the one that scores the point. A lucky guess earns nothing.
+| Feature | What it does |
+|---|---|
+| 🎯 5 rounds, 8 prompts each | Warm-up and Everyday Messages (Easy) → Stories & School (Medium) → Getting Sneaky (Hard) → No Safe Tells (Expert) |
+| 🔍 Reveal & tells | Marked phrases get underlined on reveal, with a plain-language explanation of what gave it away — or an honest note when nothing reliably did |
+| 🔄 Counterpart example | Every answer comes with a look at how the *other* side would have phrased the same thought |
+| 💾 Save & resume | Progress saves between rounds, so a round can be picked back up later instead of restarted |
+| ✦ Scoring | Stars per round and a running total, with an end-of-game read on how you did |
 
-The real lessons:
+## 🎨 Design
 
-1. Some tells still work — learn them.
-2. Detection has limits, and false confidence is its own danger.
-3. **Never accuse a person of using AI based on style alone.** Real people get hurt that way, especially students.
-4. At the frontier, provenance beats detection: ask where things came from, value people who disclose their process, judge follow-through over phrasing, and build systems that reward honesty instead of perfect detection.
+A starry night palette — deep navy blues, seafoam green, gold, and coral-blush — with small floating stars drifting in the background. Baloo 2 carries the display headlines with a rounded, playful weight; body text runs in Atkinson Hyperlegible, a typeface designed specifically for readers with low vision. That pairing wasn't incidental — a game about noticing small details should also be easy to actually read.
 
-AI is a tool. Knowing when it's in the room is a skill. Knowing the limits of that skill is wisdom.
+## 🧠 The Actual Lesson
 
-## Features
+This isn't a tool that promises to make anyone a reliable AI detector — it's built to prove the opposite, on purpose. Round 1's tells are real: stacked rhetorical patterns, apology formulas, marketing copy vague enough to describe anyone. By Round 5, those same tells stop working, because they were never really about AI — they were about weak writing, and AI stopped being weak. The last screen says it plainly: the goal was never a perfect detector. It's staying curious, asking where things came from, valuing people who are honest about their process, and never convicting a person based on style alone.
 
-- 5 rounds × 8 questions, ramping from Easy to Wisdom
-- **The "Can't tell" mechanic:** in the final round, honesty about detection's limits is the winning answer
-- Save between rounds and pick up where you left off
-- Score tracking with per-round breakdowns
-- Mobile-first design
-- Underlined telltale phrases with explanations
-- Counterpart examples showing how the other side would write it
+## 🛠️ How It Works
 
-## How it was made
+React component, single file. Progress is saved and restored using persistent storage, so play can pause between rounds and pick back up later — the first tool in the series to carry state across sessions rather than resetting on reload. Reduced-motion is respected throughout.
 
-Built by OfTh3Sea in collaboration with Claude (Anthropic) — which is exactly the kind of transparency this game is about. The concept, the pedagogy, the difficulty arc, the game mechanics (including the "Can't tell" reveal), and the design direction are mine; Claude was my pair programmer and co-writer. Human + tool, disclosed. That's the whole thesis, practiced.
+## 📋 Status — Before Publishing
 
-**A note on the samples:** the current writing samples (both "human" and "AI") are placeholders drafted during development. They're being replaced over time with verified human writing — my own, kids' dictated stories, and friends' contributions (with permission) — because a game about authenticity should be authentic under the hood.
+Rounds 1–5 are written (40 prompts). The engine already supports up to 10 rounds, so expanding is just a matter of adding more round objects — no rebuild needed.
 
-## About OfTh3Sea AI Fluency Projects
+One thing to do before this goes live: the "human" writing samples are currently illustrative placeholders and should be swapped for genuinely human-sourced text — yours, Rowan's dictated stories, friends' texts with permission — so every human sample in the game is actually, verifiably human.
 
-OfTh3Sea is where I build tools and educational projects that help people understand AI — not as a threat, but as a tool that deserves respect, transparency, and wise boundaries. This project lives in the **AI Fluency** category: teaching people how to think clearly about artificial intelligence in everyday life.
+## 🎯 Who It's For
 
-I'm a former preschool teacher (10 years) turned AI-fluency educator, certified through Anthropic's AI Fluency program. My AI coursework includes teaching frameworks, capabilities & limitations, and education for every age group from students to nonprofits to small business owners.
-
-This game is one piece of a larger collection of AI fluency projects — and more are coming.
-
-## Roadmap
-
-- Verified human-written samples throughout
-- Image rounds: AI art vs. human art (can you spot the tells in visuals?)
-- Classroom mode for teachers
-- Spanish language version
-- Expansion sets by domain (social media, marketing, academic writing, code)
-
-## Feedback & contributions
-
-Corrections, "wait, I would totally write that" objections, and sample contributions welcome — open an issue or reach out. If you have a piece of writing (yours or with permission) you'd like featured in the verified human samples section, I'd love to include it with credit.
+Teachers looking to spark a classroom conversation about AI and writing. Companies training people to question content instead of trusting a gut feeling. Parents talking with older kids about what AI can and can't be spotted doing. And especially anyone who's ever said "I can always tell" — this one's for you.
 
 ---
 
-*Made with 🖐 + ⚙️ by OfTh3Sea. Disclosure, honesty, and wise boundaries over detection and fear.*
+Created By OfTh3Sea.
