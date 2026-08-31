@@ -1,3 +1,4 @@
+<img width="4440" height="2520" alt="human_or_ai_poster" src="https://github.com/user-attachments/assets/0cb09575-7f02-429d-b0ef-371b5983ee79" />
 # 🖐️⚙️ Human or AI?
 
 *A game about the limits of your own instincts. Part of the Wavelength Series.*
